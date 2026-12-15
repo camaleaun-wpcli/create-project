@@ -12,7 +12,7 @@
     ],
     "require": {
         "php": "^5.4 || ^7.0",
-        "composer/composer": ">=1.2.0 <1.7.0 || ^1.7.1",
+        "composer/composer": "^2.2.27",
         "wp-cli/wp-cli": "^2"
     },
     "require-dev": {
@@ -49,5 +49,10 @@
     },
     "support": {
         "issues": "https://github.com/camaleaun/wpcli-create-project/issues"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
